@@ -1,0 +1,12 @@
+namespace Application.ViewModels.ClassFeeMap;
+
+public class ClassFeeMapResponse : AuditableResponse
+{
+    public Guid? ClassId { get; set; }
+    public Guid? DivisionId { get; set; }
+    public Guid? AcademicYearId { get; set; }
+    public Guid? FeeHeadId { get; set; }
+    public decimal? Amount { get; set; }
+    public int? InstallmentNo { get; set; }
+    public string? AcademicYear { get; set; }
+}

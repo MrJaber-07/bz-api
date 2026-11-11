@@ -1,0 +1,13 @@
+namespace Application.ViewModels.FeeInstallment
+{
+    public class FeeInstallmentRequest
+    {
+        public Guid? BranchId { get; set; }
+        public Guid? ClassId { get; set; }
+        public Guid? AcademicYearId { get; set; }
+        public int? InstallmentNo { get; set; }
+        public string? InstallmentName { get; set; }
+        public DateOnly? DueDate { get; set; }
+        public DateOnly? LateFeeAfter { get; set; }
+    }
+}
